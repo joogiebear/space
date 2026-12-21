@@ -24,28 +24,28 @@
   "dependencies": {
     "satellite.js": "7.2.0",
     "three": "0.187.0",
-    "vue": "^3.5.46"
+    "vue": "^3.5.48"
   },
   "devDependencies": {
     "@emnapi/core": "2.0.0-beta.2",
     "@emnapi/runtime": "2.0.0-beta.2",
     "@eslint/js": "^10.0.1",
-    "@playwright/test": "^1.65.1",
-    "@types/node": "^26.6.6",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
     "@types/three": "^0.187.0",
-    "@vitejs/plugin-vue": "^6.0.11",
+    "@vitejs/plugin-vue": "^6.1.2",
     "axe-core": "^4.14.1",
     "cross-env": "^10.1.0",
-    "eslint": "^10.15.0",
-    "eslint-config-prettier": "^10.1.8",
-    "eslint-plugin-vue": "^10.12.1",
-    "globals": "^17.14.0",
-    "jsdom": "^31.0.1",
-    "prettier": "^3.10.1",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-vue": "^10.13.0",
+    "globals": "^17.15.0",
+    "jsdom": "^31.3.0",
+    "prettier": "^3.10.3",
     "typescript": "~5.9",
-    "typescript-eslint": "^8.74.0",
-    "vite": "^8.3.8",
-    "vitest": "^5.1.1",
-    "vue-tsc": "^3.3.14"
+    "typescript-eslint": "^8.76.0",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2",
+    "vue-tsc": "^3.4.3"
   }
 }
